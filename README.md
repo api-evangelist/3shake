@@ -101,32 +101,44 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [3Shake Agentic Access](https://apis.io/agentic-access/3shake/3shake-agentic-access/)
+- [3-shake Agentic Access](https://apis.io/agentic-access/3shake/3shake-agentic-access/)
 
 #### Overlays (1)
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
-- [3Shake Reckoner External Api Overlay](https://apis.io/overlays/3shake/3shake-reckoner-external-api-overlay/)
+- [3-shake Reckoner External Api Overlay](https://apis.io/overlays/3shake/3shake-reckoner-external-api-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [3-shake API Rules](https://apis.io/rules/3shake/3shake-rules/)
 
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [3Shake Authentication](https://apis.io/security/3shake/3shake-authentication/)
-- [3Shake Domain Security](https://apis.io/security/3shake/3shake-domain-security/)
+- [3-shake Authentication](https://apis.io/security/3shake/3shake-authentication/)
+- [3-shake Domain Security](https://apis.io/security/3shake/3shake-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [3Shake Plans Pricing](https://apis.io/plans/3shake/3shake-plans-pricing/)
+- [3-shake Plans Pricing](https://apis.io/plans/3shake/3shake-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [3Shake Rate Limits](https://apis.io/rate-limits/3shake/3shake-rate-limits/)
+- [3-shake Rate Limits](https://apis.io/rate-limits/3shake/3shake-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [3-shake Finops](https://apis.io/finops/3shake/3shake-finops/)
 
 ## Where to find this API
 
@@ -148,18 +160,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 57.0** — strong · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 59.2** — strong · rubric 0.28.1 · scored 2026-11-21
 
 | Facet | Score |
 |---|---|
 | Discoverability | 73.2 |
 | Contract quality | 57.0 |
-| Contract governance | 4.5 |
-| Operational transparency | 26.3 |
+| Contract governance | 18.2 |
+| Operational transparency | 26.2 |
 | Developer ergonomics | 66.1 |
-| Access clarity | 84.2 |
+| Access clarity | 91.5 |
 
-**Agent readiness 26.7** — agent-aware
+**Agent readiness 31.1** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -169,7 +181,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | derived (partial credit) |
+| Error Semantics | verified |
 | OpenAPI Examples | partial |
 | Rate Limit Signal | documented (partial credit) |
 | Event Surface Described | derived (partial credit) |
@@ -184,8 +196,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
 
-**Regulatory alignment 29.4** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 23.5** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/3shake/](https://apis.io/providers/3shake/).
 
