@@ -1,0 +1,85 @@
+# Pricing transcribed from the provider's own page — see provenance. Numbers are quoted, not derived.
+generated: '2026-10-28'
+method: searched
+source: https://reckoner.io/price/
+sources:
+- https://reckoner.io/price/
+- https://reckoner.io/price
+provenance:
+  tool: engine/economics/harvest_pricing.py
+  run: 20261028T141238
+  grounding: every price_text was found verbatim in the fetched page text
+audience: business-product
+pricing_basis: tiered-subscription
+delivery:
+  delivery: managed
+  method: page
+  read: '2026-10-28'
+published: true
+note: 日本語の料金ページ。4プラン（Lite/Standard/Pro/Premium）。14日間無料トライアルあり。オプション料金は問い合わせ。
+plan_count: 4
+currency: JPY
+plans:
+- name: Lite
+  price_text: ¥80,000 /月
+  price: 80000
+  currency: JPY
+  period: month
+  included_quota: データ量 10 GB、実行回数 200 回、SaaS 連携、スケジュール実行、AI アシスト機能
+  overage: 上位プランへの変更、もしくは個別のご相談で柔軟に対応いたします。突然の停止は行いません。
+- name: Standard
+  price_text: ¥150,000 /月
+  price: 150000
+  currency: JPY
+  period: month
+  included_quota: データ量 30 GB、実行回数 500 回、Lite の全機能、DWH・DB 連携、HTTPコネクタ
+- name: Pro
+  price_text: ¥200,000 /月
+  price: 200000
+  currency: JPY
+  period: month
+  included_quota: データ量 50 GB、実行回数 1,000 回、Standard の全機能、コード実行機能、プロジェクト機能
+- name: Premium
+  price_text: 個別お見積
+  period: month
+  included_quota: Pro の全機能、カスタム要望開発
+rate_limit_statements:
+- データ量 10 GB 実行回数 200 回
+- データ量 30 GB 実行回数 500 回
+- データ量 50 GB 実行回数 1,000 回
+x-canonical:
+  generated: '2026-12-04'
+  vocabulary: engine/economics/plans-canonical.yml
+  models:
+  - hybrid
+  - subscription
+  units: []
+  plans:
+  - name: Lite
+    access: other
+    model: hybrid
+    model_how: derived
+    units: []
+    periods:
+    - month
+  - name: Standard
+    access: other
+    model: subscription
+    model_how: derived
+    units: []
+    periods:
+    - month
+  - name: Pro
+    access: other
+    model: subscription
+    model_how: derived
+    units: []
+    periods:
+    - month
+  - name: Premium
+    access: other
+    model: unstated
+    model_how: derived
+    units: []
+    periods:
+    - month
